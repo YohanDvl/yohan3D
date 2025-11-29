@@ -1,0 +1,7 @@
+{
+  "name": "arApp_yohan",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
