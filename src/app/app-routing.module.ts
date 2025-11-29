@@ -11,6 +11,10 @@ const routes: Routes = [
     redirectTo: 'home',
     pathMatch: 'full'
   },
+    {
+    path: 'ar',
+    loadChildren: () => import('./ar/ar.module').then( m => m.ArPageModule)
+  },
 ];
 
 @NgModule({
